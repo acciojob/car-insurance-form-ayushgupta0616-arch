@@ -8,6 +8,46 @@
 
 <body>
 	<!-- the entire body must be written by student -->
+	<form method="post">
+		<label for="name">Name:</label>
+		<input id="name" type="text" name="Name"required>
+		<br>
+		
+		<label for="email">Email:</label>
+		<input id="email" type="email" name="Email"required>
+		<br>
+		
+		<label for="gender">Gender:</label>
+		<br>
+		<input type="radio" name="gender"required>
+		<label for="gender">Male</label>
+		<input type="radio" name="gender"required>
+		<label for="gender">Female</label>
+		<br>
+
+		<label for="cars">Select Car Brand</label>
+		<select id="cars">
+			<option disabled selected>--Please select an option--</option>
+			<option>BMW</option>
+			<option>Audi</option>
+			<option>Mercedez</option>
+		</select>
+		<br>
+		
+		<label for="carage">Car Age</label>
+		<input id="carage" type="number" name="Car Age"required>
+		<br>
+		
+		<label for="dop">Date of Purchase</label>
+		<input id="dop" type="date" name="Date of Purchase"required>
+		<br>
+		
+		<label for="password">Password</label>
+		<input id="password" type="password" name="Password"required>
+		<br>
+
+		<button type="submit">Submit</button>
+	</form>
     <script type="text/javascript" src="./script.js">
 </script>
 
